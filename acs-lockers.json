@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-16T15:27:39.774998+00:00",
+  "updated_at_utc": "2026-12-18T10:38:37.019875+00:00",
   "source": "https://www.acscourier.net/el/acs-lockers/",
   "secondary_source": null,
   "note": "ACS public directory; not live availability or shipping authorization",
   "count": 1882,
   "with_postcode": 0,
   "with_address": 0,
-  "detail_page_failures": 228,
+  "detail_page_failures": 0,
   "secondary_fields_added": 0,
   "points": [
     {
@@ -11750,7 +11750,7 @@
     },
     {
       "code": "2128",
-      "name": "ACS Smartpoint Locker Ηράκλειο (Κατάστημα ACS)",
+      "name": "ΑCS Smartpoint Locker Ηράκλειο (Κατάστημα ACS)",
       "Country_Code": "GR",
       "is_locker": true,
       "type": "locker",

@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-21T11:55:32.345015+00:00",
+  "updated_at_utc": "2026-12-22T11:42:36.611262+00:00",
   "source": "https://www.acscourier.net/el/acs-lockers/",
   "secondary_source": null,
   "note": "ACS public directory; not live availability or shipping authorization",
-  "count": 1886,
+  "count": 1887,
   "with_postcode": 0,
   "with_address": 0,
-  "detail_page_failures": 12,
+  "detail_page_failures": 0,
   "secondary_fields_added": 0,
   "points": [
     {
@@ -24516,11 +24516,24 @@
     },
     {
       "code": "3114",
-      "name": "ACS Smartpoint Locker Ορεστιάδα (Αφοί Γκιζουνίδη )",
+      "name": "ACS Smartpoint Locker Ορεστιάδα (Γκιζουνίδης)",
       "Country_Code": "GR",
       "is_locker": true,
       "type": "locker",
-      "source_url": "https://www.acscourier.net/el/acs-lockers/acs-smartpoint-locker-orestiada-afoi-gkizounidi/",
+      "source_url": "https://www.acscourier.net/el/acs-lockers/acs-smartpoint-locker-orestiada-gkizounidis/",
+      "address": "",
+      "city": "",
+      "postcode": "",
+      "venue_name": "",
+      "search_aliases": ""
+    },
+    {
+      "code": "3115",
+      "name": "ΑCS Smartpoint Locker Πάρος (Home και Kitchen)",
+      "Country_Code": "GR",
+      "is_locker": true,
+      "type": "locker",
+      "source_url": "https://www.acscourier.net/el/acs-lockers/acs-smartpoint-locker-paros-home-kai-kitchen/",
       "address": "",
       "city": "",
       "postcode": "",
